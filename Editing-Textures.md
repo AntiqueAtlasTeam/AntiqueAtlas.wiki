@@ -69,7 +69,7 @@ Finally, you need to assign your custom textures to a biome in `AtlasTextures.js
 The "7" and "9" are given as an example of vanilla biome IDs.  
 Add all your texture variations for your biome (in this case with ID "35"), separated by commas. You can as well have just a single texture. The path to texture files is structured like this:
 `"pack_name:path/to/texture_file.png"`
-where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is the nested folder structure, i.e. for the example given above it is `textures/mybiome/`.
+where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is the nested folder structure, i.e. in the example above it is `textures/mybiome/`.
 
 ### Loading the Resource Pack
 Launch Minecraft, in the main menu go to "Options", "Resource Packs..." and click on your zip file that should be listed there. If you do it from the in-game menu, your textures may fail to load and you will have to restart Minecraft.
@@ -89,6 +89,6 @@ Replace the contents of `AtlasTexture.json` with the following:
   ]
 }
 ```
-All the other biomes will be added automatically when you launch Minecraft. This will replace the default texture for ocean biome with my debug texture:
+This will replace the default texture for ocean biome with my debug texture. All the other biomes will be added to config automatically with default textures when you launch Minecraft.
 
 ![The result](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_textures_screenshot.png)
