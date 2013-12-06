@@ -67,7 +67,7 @@ Finally, you need to assign your custom textures to a biome in `AtlasTextures.js
 }
 ```
 The "7" and "9" are given as an example of vanilla biome IDs.  
-Add all your texture variations for your biome (in this case with ID "35"), separated by commas. You can as well have just a single texture. The path to texture files is structured like this:
+Add all your texture variations for your biome (in this case with ID "35"), separated by commas. You can as well have just a single texture. The path to texture files is structured like this:  
 `"pack_name:path/to/texture_file.png"`
 where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is the nested folder structure, i.e. in the example above it is `textures/mybiome/`.
 
