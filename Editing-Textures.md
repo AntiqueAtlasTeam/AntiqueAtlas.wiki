@@ -48,7 +48,7 @@ mytextures-v1.0.zip
                 └───...
 ```
 
-The exact name of the zip file doesn't matter, it is the name that will be displayed in the "Resource Packs" menu. The name of the folder inside `assets` (`mytextures` in this example) doesn't have to match the name of the zip. The folder structure further inside doesn't matter at all.
+The exact name of the zip file doesn't matter, it is only used for display in the "Resource Packs" menu. The name of the folder inside `assets` (`mytextures` in this example) doesn't have to match the name of the zip. The folder structure further inside doesn't matter at all.
 
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
