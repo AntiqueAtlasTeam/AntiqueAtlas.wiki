@@ -17,7 +17,8 @@ The standard texture sets are called "sets" in the sense that some of them (such
 If another mod that you have installed adds a new biome, their biome ID will also be in this config file. Check the mod's config file to find out what ID their biome has been assigned. If the authors of the mod registered their biome in Forge Biome Dictionary with standard biome types, Antique Atlas will use that information to infer a fitting texture set. I.e. if a biome has been registered with type Water, water texture set will be assigned to it.
 
 ## Adding custom textures
-You can make your own textures and assign them to any biome in the config. Your textures must follow [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/). Examples:  
+You can make your own textures and assign them to any biome in the config. Your textures must follow [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/). Examples:
+
 ![Forest tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/forest2.png)
 ![Mountains tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/mountains.png)
 
@@ -58,19 +59,15 @@ Finally, you need to assign your custom textures to a biome in `AtlasTextures.js
   ...
   "7": "WATER",
   "9": "BEACH",
-  # This is a comment. The biomes above are assumed to be vanilla
-  # biomes in this example. The following is some mod biome:
   "35": [
     "mytextures:textures/mybiome/texture1.png",
     "mytextures:textures/mybiome/texture2.png"
     ...
-    # Add all your texture variations for this biome, separated by
-    # commas. You can as well have just a single texture.
   ]
 }
 ```
-
-The path to your texture is structured as follows:
+The "7" and "9" are given as an example of vanilla biome IDs.  
+Add all your texture variations for your biome (in this case with ID "35"), separated by commas. You can as well have just a single texture. The path to texture files is structured like this:
 `"pack_name:path/to/texture_file.png"`
 where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is the nested folder structure, i.e. for the example given above it is `textures/mybiome/`.
 
@@ -78,18 +75,20 @@ where `pack_name` is the name of the folder directly under `assets` in the zip, 
 Launch Minecraft, in the main menu go to "Options", "Resource Packs..." and click on your zip file that should be listed there. If you do it from the in-game menu, your textures may fail to load and you will have to restart Minecraft.
 
 ### Example resource pack
-Here's an example resource pack with a single texture which I used to debug my mod with:  
+Here's an example resource pack with a single texture which I used to debug my mod with:
+
 ![My Autotile test texture](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_texture1.png)  
+
 Download here: [http://adf.ly/aOEGR](http://adf.ly/aOEGR)
+
 Replace the contents of `AtlasTexture.json` with the following:
 ```
 {
   "0": [
     "mytextures:textures/test_texture1.png"
   ]
-  # All the other biomes will be added automatically
 }
 ```
-This will replace the default texture for ocean biome with my debug texture:
+All the other biomes will be added automatically when you launch Minecraft. This will replace the default texture for ocean biome with my debug texture:
 
 ![The result](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_textures_screenshot.png)
