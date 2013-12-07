@@ -22,7 +22,8 @@ You can make your own textures and assign them to any biome in the config. Your 
 ![Forest tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/forest2.png)
 ![Mountains tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/mountains.png)
 
-In order to fit in with the default textures your textures must also have transparent background and only contain pixels painted with color `0x330000` (dark brown) with various alpha (transparency) values.  
+In order to fit in with the default textures your textures must also have transparent background and only contain pixels painted with color `0x330000` (dark brown) with various alpha (transparency) values.
+
 Then you have to put your texture files in a resource pack.
 ### Making a Resource Pack (Minecraft 1.6.x)
 Create a text file `pack.meta`, open it in a text editor and fill it with the following content:
