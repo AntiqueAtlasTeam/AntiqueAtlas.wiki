@@ -1,5 +1,5 @@
 ## Config file
-To adjust what texture is used in each biome you have to edit the config file located at `.minecraft/config/AtlasTextures.json`
+To adjust what texture is used in each biome you have to edit the config file located at `.minecraft/config/antiqueatlas/textures.json`
 This file will be created on the first run of the mod, and it will look something like this:
 ```
 {
@@ -11,6 +11,9 @@ This file will be created on the first run of the mod, and it will look somethin
 }
 ```
 These are key-value pairs, the number key being biome ID, the text value being the name of texture set. Default texture sets have their names in upper case (WATER, PLAINS, MOUNTAINS etc). You can reassign texture sets to biomes as you please. For biome IDs consult [Minecraft Wiki](http://minecraft.gamepedia.com/Biome).
+
+### Negative IDs
+Those are for special tiles registered to the TileAPI. You can find out which ID means what in the config file `tileids.json`.
 ### Texture sets
 The standard texture sets are called "sets" in the sense that some of them (such as MOUNTAINS and FOREST) contain several variations of a texture. When biome data is loaded into atlas, each chunk is assigned one texture file out of the texture set at random, so a large area filled with just one biome looks more varied.
 ### Other mods
@@ -55,7 +58,7 @@ The exact name of the zip file doesn't matter, it is only used for display in th
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
 ### Modifying the config
-Finally, you need to assign your custom textures to a biome in `AtlasTextures.json`. It should look like this:
+Finally, you need to assign your custom textures to a biome in `textures.json`. It should look like this:
 ```
 {
   ...
@@ -83,7 +86,7 @@ Here's an example resource pack with a single texture which I used to debug my m
 
 Download here: [http://adf.ly/aOEGR](http://adf.ly/aOEGR)
 
-Replace the contents of `AtlasTexture.json` with the following:
+Replace the contents of `texture.json` with the following:
 ```
 {
   "0": [
