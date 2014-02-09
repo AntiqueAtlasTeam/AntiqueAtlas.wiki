@@ -1,6 +1,6 @@
 **API version: 1.0**
 
-Use the class `hunternif.mc.atlas.api.AtlasAPI` to obtain a reference to the API. There are 2 actual APIs: BiomeAPI and TileAPI. _**Each texture must be a tilesheet following the Autotile layout!**_ _(see the [Editing Textures](https://github.com/Hunternif/AntiqueAtlas/wiki/Editing-Textures#wiki-adding-custom-textures))_
+Use the class `hunternif.mc.atlas.api.AtlasAPI` to obtain a reference to the API. There are 2 actual APIs: BiomeAPI and TileAPI. _**Each texture must be a tilesheet following the Autotile layout!**_ _(see [Editing Textures](https://github.com/Hunternif/AntiqueAtlas/wiki/Editing-Textures#wiki-adding-custom-textures))_
 
 ### BiomeAPI
 
