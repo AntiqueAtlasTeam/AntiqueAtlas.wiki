@@ -2,7 +2,7 @@
 
 Use the class `hunternif.mc.atlas.api.AtlasAPI` to obtain a reference to the API. There are 2 actual APIs: BiomeAPI and TileAPI. _**Each texture must be a tilesheet following the Autotile layout!**_ _(see [Editing Textures](https://github.com/Hunternif/AntiqueAtlas/wiki/Editing-Textures#wiki-adding-custom-textures))_
 
-### BiomeAPI
+## BiomeAPI
 
 Allows other mods to register custom textures for biomes. The workflow:
 
@@ -15,7 +15,7 @@ Consider saving the config only if some texture was actually changed (i.e. `setT
 
 Each texture setter method accepts an array of textures. The purpose of this is to choose a random texture for each tile, so that the map has a better, more varied look.
 
-### TileAPI
+## TileAPI
 
 Allows other mods to put custom tiles in the Atlases. The workflow:
 
