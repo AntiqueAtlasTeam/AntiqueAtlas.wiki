@@ -6,7 +6,7 @@ _**Each texture must be a tilesheet following the Autotile layout!**_ _(see [Edi
 
 To develop with the API, put a _deobfuscated_ jar in your project's library folder and add it to build path. You can find the latest build on the [releases page](https://github.com/Hunternif/AntiqueAtlas/releases).
 
-[This sample project](https://github.com/Hunternif/AntiqueAtlasApiExample) serves as a reference for using the TileAPI. Its build script automates packaging of a release, excluding the API from the jar.
+[This sample project](https://github.com/Hunternif/AntiqueAtlasApiExample) serves as a reference for using the TileAPI. The build script automates packaging of a release build, excluding the API from the jar.
 
 ## BiomeAPI
 
