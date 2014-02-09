@@ -31,4 +31,4 @@ Allows other mods to put custom tiles in the Atlases. The workflow:
 
 Use the method `putCustomTile(world, dimension, tileName, chunkX, chunkZ)`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
 
-Adjacent tiles with the same tile name will be "stitched" together like biomes. So if you want, for example, to have separate little buildings, you must use different tile names for each building, or make a tilesheet that only consists of single-tile-sized buildings, without transitions.
+Adjacent tiles with the same name will be "stitched" together like chunks of the same biome. If you wish, for example, to have separate little houses instead of one large house, you must use different tile names for each chunk, or make a tilesheet that only consists of single-tile-sized houses, without transitions.
