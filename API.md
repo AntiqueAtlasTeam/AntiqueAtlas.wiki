@@ -26,8 +26,8 @@ Each texture setter method accepts an array of textures. The purpose of this is 
 Allows other mods to put custom tiles in the Atlases. The workflow:
 
 1. Decide on a unique name for you custom tile (i.e. `zeldaSwordSkillsDungeon`)
-2. During initialization of your mod, _on the client_ set textures for that unique name.
-3. Anytime during the game, put your custom tile at chunk coordinates.
+2. During initialization of your mod, _on the client side_ set textures for that unique name.
+3. Anytime during the game, _on the server side_ put your custom tile at chunk coordinates.
 
 Use the method `putCustomTile(world, dimension, tileName, chunkX, chunkZ)`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
 
