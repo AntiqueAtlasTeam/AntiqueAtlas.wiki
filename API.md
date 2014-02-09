@@ -1,6 +1,6 @@
 **API version: 1.0**
 
-Use the class `hunternif.mc.atlas.api.AtlasAPI` to obtain a reference to the API. There are 2 actual APIs: BiomeAPI and TileAPI.
+Use the class `[hunternif.mc.atlas.api.AtlasAPI](https://github.com/Hunternif/AntiqueAtlas/blob/master/src/hunternif/mc/atlas/api/AtlasAPI.java)` to obtain a reference to the API. There are 2 actual APIs: BiomeAPI and TileAPI.
 
 _**Each texture must be a tilesheet following the Autotile layout!**_ _(see [Editing Textures](https://github.com/Hunternif/AntiqueAtlas/wiki/Editing-Textures#wiki-adding-custom-textures))_
 
@@ -12,7 +12,7 @@ To develop with the API, put a _deobfuscated_ jar in your project's library fold
 
 Allows other mods to register custom textures for biomes. The workflow:
 
-1. During initialization of your mod, _on the client_ set textures for your biome IDs.
+1. During initialization of your mod, _on the client side_ set textures for your biome IDs.
 2. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
 
 In order to allow players to manually customize their texture configs, consider using the methods `setTextureIfNone`, which will only set the texture for biome ID if it was not present in the config file. Methods `setTexture` will override the config.
@@ -25,7 +25,7 @@ Each texture setter method accepts an array of textures. The purpose of this is 
 
 Allows other mods to put custom tiles in the Atlases. The workflow:
 
-1. Decide on a unique name for you custom tile (i.e. `zeldaSwordSkillsDungeon`)
+1. Decide on a unique name for you custom tile (i.e. `"zeldaSwordSkillsDungeon"`)
 2. During initialization of your mod, _on the client side_ set textures for that unique name.
 3. Anytime during the game, _on the server side_ put your custom tile at chunk coordinates.
 
