@@ -1,6 +1,6 @@
 **API version: 1.0**
 
-You can find the latest build on the [releases page](https://github.com/Hunternif/AntiqueAtlas/releases). The API is included in the regular mod jar.
+You can find the latest build on the [releases page](https://github.com/Hunternif/AntiqueAtlas/releases). The API is included in the mod jar.
 
 Use the class [`hunternif.mc.atlas.api.AtlasAPI`](https://github.com/Hunternif/AntiqueAtlas/blob/master/src/hunternif/mc/atlas/api/AtlasAPI.java) to obtain a reference to the API. There are 2 actual APIs: [BiomeAPI](#biomeapi) and [TileAPI](#tileapi).
 
