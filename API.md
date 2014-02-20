@@ -51,8 +51,6 @@ Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, 
 
 **"red_x_large"** ![the actual default, used when placing a marker via the GUI](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_large.png)
 
-**"red_x_small"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_small.png)
-
 **"google"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/google_marker.png)
 
 Marker textures have to be square; the center of the image will be placed directly above the specified block coordinates.
