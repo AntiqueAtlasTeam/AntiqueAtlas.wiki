@@ -1,8 +1,8 @@
-**API version: 1.0**
+**API version: 2.0**
 
 You can find the latest build on the [releases page](https://github.com/Hunternif/AntiqueAtlas/releases). The API is included in the mod jar.
 
-Use the class [`hunternif.mc.atlas.api.AtlasAPI`](https://github.com/Hunternif/AntiqueAtlas/blob/master/src/hunternif/mc/atlas/api/AtlasAPI.java) to obtain a reference to the API. There are 2 actual APIs: [BiomeAPI](#biomeapi) and [TileAPI](#tileapi).
+Use the class [`hunternif.mc.atlas.api.AtlasAPI`](https://github.com/Hunternif/AntiqueAtlas/blob/master/src/hunternif/mc/atlas/api/AtlasAPI.java) to obtain a reference to the API. There are 3 actual APIs: [BiomeAPI](#biomeapi), [TileAPI](#tileapi) and [MarkerAPI](#markerapi).
 
 [This example project](https://github.com/Hunternif/AntiqueAtlasApiExample) serves as a reference for using the TileAPI.
 
@@ -36,3 +36,23 @@ _Each texture must be a tilesheet following [the Autotile layout](http://blog.rp
 Use the method `putCustomTile(world, dimension, tileName, chunkX, chunkZ)`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
 
 Adjacent tiles with the same name will be "stitched" together like chunks of the same biome. If you wish, for example, to have separate little houses instead of one large house, you must use different tile names for each chunk, or make a tilesheet that only consists of single-tile-sized houses, without transitions.
+
+## MarkerAPI
+
+Allows other mods to put custom markers in a specific atlas or in all atlases globally. The workflow:
+
+1. If you want to use one of the default marker icons, skip to phase 5. If you want to use a custom icon, then:
+2. Decide on a unique name for your custom marker type.
+3. During initialization of your mod, _on the client side_ set texture for that unique name.
+4. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
+5. Anytime during the game, put a marker with a default type or your custom type at block coordinates. This can be done both on the client and the server side.
+
+Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, or `putGlobalMarker`, if you want your marker to appear on every atlas in the world. If can pass an empty string as the `label` argument, then no tooltip will be display over that marker. The `x` and `z` arguments are block coordinates. As of mod version 3.0, the marker types available by default are:
+
+**"red_x_large"** ![the actual default, used when placing a marker via the GUI](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_large.png)
+
+**"red_x_small"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_small.png)
+
+**"google"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/google_marker.png)
+
+Marker textures have to be square; the center of the image will be placed directly above the specified block coordinates.
