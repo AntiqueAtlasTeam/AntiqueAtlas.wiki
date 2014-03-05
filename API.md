@@ -47,7 +47,7 @@ Allows other mods to put custom markers in a specific atlas or in all atlases gl
 4. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
 5. Anytime during the game, put a marker with a default type or your custom type at block coordinates. This can be done both on the client and the server side.
 
-Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, or `putGlobalMarker`, if you want your marker to appear on every atlas in the world. If can pass an empty string as the `label` argument, then no tooltip will be display over that marker. The `x` and `z` arguments are block coordinates. As of mod version 3.0, the marker types available by default are:
+Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, or `putGlobalMarker`, if you want your marker to appear on every atlas in the world. If can pass an empty string as the `label` argument, then no tooltip will be display over that marker. The `x` and `z` arguments are block coordinates. As of mod version 3.0.2, the marker types available by default are:
 
 **"red_x_large"** ![the actual default, used when placing a marker via the GUI](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_large.png)
 
