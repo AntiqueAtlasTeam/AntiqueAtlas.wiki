@@ -55,4 +55,4 @@ Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, 
 
 **"google"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/google_marker.png)
 
-Marker textures have to be square; the center of the image will be placed directly above the specified block coordinates.
+Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates.
