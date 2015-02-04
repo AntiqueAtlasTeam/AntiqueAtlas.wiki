@@ -118,7 +118,7 @@ Open the file `texture_sets.json` and write your texture set there in the follow
 }
 ```
 
-Then in the file `biome_textures.json` match the biome id with your texture set:
+Then in the file `textures.json` match the biome id with your texture set, like this:
 ```
   ...
   "99": "my_unique_texture_set_name",
