@@ -10,12 +10,13 @@ This file will be created on the first run of the mod, and it will look somethin
   ...
 }
 ```
-These are key-value pairs, the number key being biome ID, the text value being the name of texture set. Default texture sets have their names in upper case (WATER, PLAINS, MOUNTAINS etc). You can reassign texture sets to biomes as you please. For biome IDs consult [Minecraft Wiki](http://minecraft.gamepedia.com/Biome).
+These are key-value pairs, the number key being biome ID, the text value being the name of texture set. Default texture sets have their names in upper case (WATER, PLAINS, MOUNTAINS etc). You can reassign texture sets to biomes as you please. For biome IDs consult the [Minecraft Wiki](http://minecraft.gamepedia.com/Biome).
 
 ### Negative IDs
 Those are for special tiles registered to the TileAPI. You can find out which ID means what in the config file `tileids.json`.
 ### Texture sets
 The standard texture sets are called "sets" in the sense that some of them (such as MOUNTAINS and FOREST) contain several variations of a texture. When biome data is loaded into atlas, each chunk is assigned one texture file out of the texture set at random, so a large area filled with just one biome looks more varied.
+You can create your own texture set with a unique name. See [#Custom texture set].
 ### Other mods
 If another mod that you have installed adds a new biome, their biome ID will also be in this config file. Check the mod's config file to find out what ID their biome has been assigned. If the authors of the mod registered their biome in Forge Biome Dictionary with standard biome types, Antique Atlas will use that information to infer a fitting texture set. I.e. if a biome has been registered with type Water, water texture set will be assigned to it.
 
@@ -64,7 +65,7 @@ Finally, you need to assign your custom textures to a biome in `textures.json`. 
   ...
   "7": "WATER",
   "9": "BEACH",
-  "35": [
+  "99": [
     "mytextures:textures/mybiome/texture1.png",
     "mytextures:textures/mybiome/texture2.png"
     ...
@@ -97,3 +98,28 @@ Replace the contents of `texture.json` with the following:
 This will replace the default texture for ocean biome with my debug texture. All the other biomes will be added to config automatically with default textures when you launch Minecraft.
 
 ![The result](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_textures_screenshot.png)
+
+## Custom texture set
+
+Open the file `texture_sets.json` and write your texture set there in the following format:
+```
+{
+  "version": 1,
+  "data": {
+    ...
+    "my_unique_texture_set_name": [
+      "mytextures:textures/mybiome/texture1.png",
+      "mytextures:textures/mybiome/texture2.png"
+      ...
+    ],
+    ...
+  }
+}
+```
+
+Then in the file `biome_textures.json` match the biome id with your texture set:
+```
+  ...
+  "99": "my_unique_texture_set_name",
+  ...
+```
