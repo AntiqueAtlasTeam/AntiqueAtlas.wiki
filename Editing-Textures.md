@@ -16,6 +16,7 @@ These are key-value pairs, the number key being biome ID, the text value being t
 Those are for special tiles registered to the TileAPI. You can find out which ID means what in the config file `tileids.json`.
 ### Texture sets
 The standard texture sets are called "sets" in the sense that some of them (such as MOUNTAINS and FOREST) contain several variations of a texture. When biome data is loaded into atlas, each chunk is assigned one texture file out of the texture set at random, so a large area filled with just one biome looks more varied.
+
 You can create your own texture set with a unique name. See [Custom texture set](#custom-texture-set).
 ### Other mods
 If another mod that you have installed adds a new biome, their biome ID will also be in this config file. Check the mod's config file to find out what ID their biome has been assigned. If the authors of the mod registered their biome in Forge Biome Dictionary with standard biome types, Antique Atlas will use that information to infer a fitting texture set. I.e. if a biome has been registered with type Water, water texture set will be assigned to it.
