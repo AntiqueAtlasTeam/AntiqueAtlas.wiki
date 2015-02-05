@@ -11,3 +11,5 @@ Here are the icons available by default as of mod version 4.1.1:
 You can add your own marker icons by editing the config file `marker_textures.json` located at `.minecraft/config/antiqueatlas/`. The config contains pairs `unique marker type name - texture file`. You can change the textures assigned to default marker types (icons) or add your own. The process of adding your own custom textures is described in [Editing Textures](editing-Textures#adding-custom-textures) (ignore the parts specific to biome textures).
 
 Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates.
+
+If you share an atlas with someone who doesn't have your custom textures, they will see the default icon instead ("red_x_small")
