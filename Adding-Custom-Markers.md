@@ -8,6 +8,6 @@ Here are the icons available by default as of mod version 4.1.1:
 
 **"village"** ![](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/village.png)
 
-You can add your own marker icons by editing the config file `.minecraft/config/antiqueatlas/marker_textures.json`. The config consists of "unique icon name - texture file" pairs. You can change the textures assigned to default markers  The process of adding your own custom textures is described in [Editing Textures](editing-Textures#adding-custom-textures) (ignore the parts specific to biome textures).
+You can add your own marker icons by editing the config file `marker_textures.json` located at `.minecraft/config/antiqueatlas/`. The config contains pairs `unique marker type name - texture file`. You can change the textures assigned to default marker types (icons) or add your own. The process of adding your own custom textures is described in [Editing Textures](editing-Textures#adding-custom-textures) (ignore the parts specific to biome textures).
 
 Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates.
