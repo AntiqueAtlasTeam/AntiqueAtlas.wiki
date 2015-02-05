@@ -4,7 +4,7 @@ You can find the latest build on the [releases page](https://github.com/Hunterni
 
 Use the class [`hunternif.mc.atlas.api.AtlasAPI`](https://github.com/Hunternif/AntiqueAtlas/blob/master/src/hunternif/mc/atlas/api/AtlasAPI.java) to obtain a reference to the API. There are 2 actual APIs: [TileAPI](#tileapi) and [MarkerAPI](#markerapi).
 
-**Outdated!** [This example project](https://github.com/Hunternif/AntiqueAtlasApiExample) serves as a reference for using the TileAPI.
+~~[This example project](https://github.com/Hunternif/AntiqueAtlasApiExample) serves as a reference for using the TileAPI.~~ **Outdated!**
 
 To develop with the API, you need to add a _deobfuscated_ jar to your project's build path. (Consult your IDE's documentation for how to do that.)
 
