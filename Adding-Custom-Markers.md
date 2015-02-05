@@ -12,4 +12,4 @@ You can add your own marker icons by editing the config file `marker_textures.js
 
 Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates.
 
-If you share an atlas with someone who doesn't have your custom textures, they will see the default icon instead ("red_x_small")
+If you share an Atlas with custom icons with someone who doesn't have your custom textures, they will see the default icon instead ("red_x_small")
