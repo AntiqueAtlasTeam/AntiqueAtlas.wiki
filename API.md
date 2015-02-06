@@ -12,7 +12,7 @@ To develop with the API, you need to add a _deobfuscated_ jar to your project's 
 
 Allows other mods to register custom textures for biomes. The workflow:
 
-1. During initialization of your mod, _on the client side_ set textures for your biome IDs.
+1. During initialization of your mod, _on the client side_ set textures for your biome IDs by calling `setBiomeTexture(biome, textureSet)`. (There are more variants of this method)
 2. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
 
 _Each texture must be a tilesheet following [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/)._
@@ -29,7 +29,7 @@ Allows other mods to put custom tiles into the Atlases, both globally and locall
 
 _Each texture must be a tilesheet following [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/)._
 
-Use the method `putCustomTile(world, dimension, tileName, chunkX, chunkZ)`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
+Use the method `putCustomTile(world, atlasID, tileName, chunkX, chunkZ)` or `putCustomGlobalTile`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
 
 Adjacent tiles with the same name will be "stitched" together like chunks of the same biome. If you wish, for example, to have separate little houses instead of one large house, you must use different tile names for each chunk, or make a tilesheet that only consists of single-tile-sized houses, without transitions.
 
@@ -48,7 +48,7 @@ Allows other mods to put custom markers in a specific atlas or in all atlases gl
 4. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
 5. Anytime during the game, put a marker with a default type or your custom type at block coordinates. This can be done both on the client and the server side.
 
-Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, or `putGlobalMarker`, if you want your marker to appear on every atlas in the world. If can pass an empty string as the `label` argument, then no tooltip will be display over that marker. The `x` and `z` arguments are block coordinates. As of mod version 4.1, the marker types available by default are:
+Use the method `putMarker(world, visibleAhead, atlasID, markerType, label, x, z)`, or `putGlobalMarker`, if you want your marker to appear on every atlas in the world. If can pass an empty string as the `label` argument, then no tooltip will be display over that marker. The `x` and `z` arguments are block coordinates. As of mod version 4.1, the marker types available by default are:
 
 **"red_x_large"** ![the actual default, used when placing a marker via the GUI](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/markers/red_x_large.png)
 
@@ -60,4 +60,4 @@ Use the method `putMarker(world, dimension, atlasID, markerType, label, x, z)`, 
 
 Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates.
 
-Consult the javadocs for more details and additional methods.
+Consult the sources or javadocs for more details and additional methods.
