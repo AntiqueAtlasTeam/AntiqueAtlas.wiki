@@ -1,4 +1,4 @@
-Here are the icons available by default as of mod version 4.1.1:
+Here are the icons available by default as of mod version 4.2:
 
 **"red_x_large"** ![the actual default, used when placing a marker via the GUI](https://raw.githubusercontent.com/Hunternif/AntiqueAtlas/master/src/main/resources/assets/antiqueatlas/textures/gui/markers/red_x_large.png)
 
