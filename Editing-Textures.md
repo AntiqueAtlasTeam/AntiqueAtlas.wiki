@@ -60,7 +60,7 @@ The exact name of the zip file doesn't matter, it is only used for display in th
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
 ### Step 2. Modifying the config
-Finally, you need to assign your custom textures to a biome in `textures.json`. If you don't want to create a custom texture set, it would have to look like this:
+Now you need to assign your custom textures to a biome in `textures.json`. If you don't want to create a custom texture set, it would have to look like this (otherwise see [Custom texture set](#custom-texture-set)):
 ```
 {
   ...
