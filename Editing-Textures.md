@@ -29,8 +29,8 @@ You can make your own textures and assign them to any biome in the config. Your 
 
 In order to fit in with the default texture style, your textures should have transparent background and drawn with the single color `0x330000` (dark brown) with various alpha (transparency) levels.
 
-Then you have to put your texture files in a resource pack.
-### Making a Resource Pack (Minecraft 1.6.x)
+You will need to put your textures in a resource pack and enable it in Minecraft's Options menu, and also add the file names and paths of your textures to the relevant Antique Alas config file.
+### Step 1. Making a Resource Pack (Minecraft 1.6.x)
 Create a text file `pack.meta`, open it in a text editor and fill it with the following content:
 ```
 {
@@ -55,11 +55,11 @@ mytextures-v1.0.zip
                 └───...
 ```
 
-The exact name of the zip file doesn't matter, it is only used for display in the "Resource Packs" menu. The name of the folder inside `assets` (`mytextures` in this example) doesn't have to match the name of the zip. The folder structure further inside doesn't matter at all.
+The exact name of the zip file doesn't matter, it is only used for display in the "Resource Packs" menu. The name of the folder inside `assets` (`mytextures` in this example) doesn't have to match the name of the zip. Inside the folder you can organize the files however you want.
 
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
-### Modifying the config
+### Step 2. Modifying the config
 Finally, you need to assign your custom textures to a biome in `textures.json`. It should look like this:
 ```
 {
@@ -76,9 +76,9 @@ Finally, you need to assign your custom textures to a biome in `textures.json`. 
 The "7" and "9" are given as an example of vanilla biome IDs.  
 Add all your texture variations for your biome (in this case with ID "35"), separated by commas. You can as well have just a single texture. The path to texture files is structured like this:  
 `"pack_name:path/to/texture_file.png"`
-where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is the nested folder structure, i.e. in the example above it is `textures/mybiome/`.
+where `pack_name` is the name of the folder directly under `assets` in the zip, and `path/to/` is your nested folder structure, i.e. in the example above it is `textures/mybiome/`.
 
-### Loading the Resource Pack
+### Step 3. Loading the Resource Pack
 Launch Minecraft, in the main menu go to "Options", "Resource Packs..." and click on your zip file that should be listed there. If you do it from the in-game menu, your textures may fail to load and you will have to restart Minecraft.
 
 ### Example resource pack
@@ -102,6 +102,7 @@ This will replace the default texture for ocean biome with my debug texture. All
 
 ## Custom texture set
 
+Instead of listing all the texture files in biome_textures.json you could create a named texture set.
 Open the file `texture_sets.json` and write your texture set there in the following format:
 ```
 {
