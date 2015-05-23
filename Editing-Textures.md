@@ -15,7 +15,7 @@ These are key-value pairs, the number key being biome ID, the text value being t
 ### Negative IDs
 Those are for special tiles registered to the TileAPI. You can find out which ID means what in the config file `tileids.json`.
 ### Texture sets
-The standard texture sets are called "sets" in the sense that some of them (such as MOUNTAINS and FOREST) contain several variations of a texture. When biome data is loaded into atlas, each chunk is assigned one texture file out of the texture set at random, so a large area filled with just one biome looks more varied.
+The standard texture sets are called "sets" in the sense that most of them contain several variations of a texture. When biome data is loaded into atlas, each chunk is assigned one texture file out of the texture set at random, so a large area filled with just one biome looks more varied.
 
 You can create your own texture set with a unique name. See [Custom texture set](#custom-texture-set).
 ### Other mods
@@ -60,7 +60,7 @@ The exact name of the zip file doesn't matter, it is only used for display in th
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
 ### Step 2. Modifying the config
-Finally, you need to assign your custom textures to a biome in `textures.json`. It should look like this:
+Finally, you need to assign your custom textures to a biome in `textures.json`. If you don't want to create a custom texture set, it would have to look like this:
 ```
 {
   ...
@@ -102,7 +102,7 @@ This will replace the default texture for ocean biome with my debug texture. All
 
 ## Custom texture set
 
-Instead of listing all the texture files in biome_textures.json you could create a named texture set.
+Instead of listing all the texture files in `biome_textures.json` you could create a named texture set.
 Open the file `texture_sets.json` and write your texture set there in the following format:
 ```
 {
