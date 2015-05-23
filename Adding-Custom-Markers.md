@@ -24,7 +24,7 @@ Here are the icons available by default as of mod version 4.2:
 
 **"nether_portal"** ![](https://raw.githubusercontent.com/Hunternif/AntiqueAtlas/master/src/main/resources/assets/antiqueatlas/textures/gui/markers/nether_portal.png)
 
-You can add your own marker icons by editing the config file `marker_textures.json` located at `.minecraft/config/antiqueatlas/`. The config contains pairs `unique marker type name - texture file`. You can change the textures assigned to default marker types (icons) or add your own. The process of adding your own custom textures is described in [Editing Textures](editing-Textures#adding-custom-textures) (ignore the parts specific to biome textures).
+You can add your own marker icons by editing the config file `marker_textures.json` located at `.minecraft/config/antiqueatlas/`. The config contains pairs `unique marker type name - texture file`. You can change the textures assigned to default marker types (icons) or add your own. The process of adding your own custom textures is similar to [Editing Textures](editing-Textures#adding-custom-textures) (only there are no texture sets and you have to modify `marker_textures.json` instead of `biome_textures.json`).
 
 Marker textures have to be square; the center of the image will be placed directly at the specified block coordinates. The icon texture is supposed to have a lot of empty space around it (take a closer look at the images above): this way you can have icons like the "google" pin, where the icon itself is positioned above the marked spot.
 
