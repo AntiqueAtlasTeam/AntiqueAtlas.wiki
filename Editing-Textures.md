@@ -1,5 +1,5 @@
 ## Config file
-To adjust what texture is used in each biome you have to edit the config file located at `.minecraft/config/antiqueatlas/textures.json`
+To adjust what texture is used in each biome you have to edit the config file located at `.minecraft/config/antiqueatlas/biome_textures.json`
 This file will be created on the first run of the mod, and it will look something like this:
 ```
 {
@@ -60,7 +60,7 @@ The exact name of the zip file doesn't matter, it is only used for display in th
 Put the resulting zip file inside the folder `.minecraft/resourcepacks`.
 
 ### Step 2. Modifying the config
-Now you need to assign your custom textures to a biome in `textures.json`. If you don't want to create a custom texture set, it would have to look like this (otherwise see [Custom texture set](#custom-texture-set)):
+Now you need to assign your custom textures to a biome in `biome_textures.json`. If you don't want to create a custom texture set, it would have to look like this (otherwise see [Custom texture set](#custom-texture-set)):
 ```
 {
   ...
@@ -88,7 +88,7 @@ Here's an example resource pack with a single texture which I used to debug my m
 
 Download here: [http://adf.ly/aOEGR](http://adf.ly/aOEGR)
 
-Replace the contents of `texture.json` with the following:
+Replace the contents of `biome_textures.json` with the following:
 ```
 {
   "0": [
@@ -119,7 +119,7 @@ Open the file `texture_sets.json` and write your texture set there in the follow
 }
 ```
 
-Then in the file `textures.json` match the biome id with your texture set, like this:
+Then in the file `biome_textures.json` match the biome id with your texture set, like this:
 ```
   ...
   "99": "my_unique_texture_set_name",
