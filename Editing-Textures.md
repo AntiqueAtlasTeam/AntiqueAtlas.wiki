@@ -24,8 +24,8 @@ If another mod that you have installed adds a new biome, their biome ID will als
 ## Adding custom textures
 You can make your own textures and assign them to any biome in the config. Your textures must follow [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/). Examples:
 
-![Forest tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/forest2.png)
-![Mountains tile](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/mountains.png)
+![Forest tile](https://drive.google.com/uc?id=1vbjiUN8cK11hAJSSXEivCbV4Ez2Z2EX2)
+![Mountains tile](https://drive.google.com/uc?id=13z3wVwtyyVuRV8KPXREPGilH5prNaGlp)
 
 In order to fit in with the default texture style, your textures should have transparent background and drawn with the single color `0x330000` (dark brown) with various alpha (transparency) levels.
 
@@ -84,9 +84,9 @@ Launch Minecraft, in the main menu go to "Options", "Resource Packs..." and clic
 ### Example resource pack
 Here's an example resource pack with a single texture which I used to debug my mod with:
 
-![My Autotile test texture](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_texture1.png)  
+![My Autotile test texture](https://drive.google.com/uc?id=168E8HyUkmZBqw8w7F9wWOdiF77OFoCgi)  
 
-Download here: [http://adf.ly/aOEGR](http://adf.ly/aOEGR)
+Download here: [mytextures-v1.0.zip](https://drive.google.com/open?id=1-pRB2DPXnwuBByJ7ZBBrdRVa4r2-7cq_)
 
 Replace the contents of `biome_textures.json` with the following:
 ```
@@ -98,7 +98,7 @@ Replace the contents of `biome_textures.json` with the following:
 ```
 This will replace the default texture for ocean biome with my debug texture. All the other biomes will be added to config automatically with default textures when you launch Minecraft.
 
-![The result](https://dl.dropboxusercontent.com/u/6746449/AntiqueAtlas/tutorial/test_textures_screenshot.png)
+![The result](https://drive.google.com/uc?id=1T-W8BkwSW1OS0raQGrggSktIK-wmHDNu)
 
 ## Custom texture set
 
