@@ -15,7 +15,7 @@ Allows other mods to register custom textures for biomes. The workflow:
 1. During initialization of your mod, _on the client side_ set textures for your biome IDs by calling `setBiomeTexture(biome, textureSet)`. (There are more variants of this method)
 2. Save the config, so the textures will be loaded automatically next time, or manually modified by the players.
 
-_Each texture must be a tilesheet following [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/)._
+_Each texture must be a tilesheet following [the Autotile layout](https://www.rpgmakerweb.com/blog/classic-tutorial-how-autotiles-work)._
 
 Each texture setter method accepts an array of textures. The purpose of this is to choose a random texture for each tile, so that the map has a better, more varied look.
 
@@ -27,7 +27,7 @@ Allows other mods to put custom tiles into the Atlases, both globally and locall
 2. During initialization of your mod, _on the client side_ set textures for that unique name by calling `setCustomTileTexture(name, textureSet)`.
 3. Anytime during the game, _on the server side_ put your custom tile at chunk coordinates.
 
-_Each texture must be a tilesheet following [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/)._
+_Each texture must be a tilesheet following [the Autotile layout](https://www.rpgmakerweb.com/blog/classic-tutorial-how-autotiles-work)._
 
 Use the method `putCustomTile(world, atlasID, tileName, chunkX, chunkZ)` or `putCustomGlobalTile`. In case of a custom building, the appropriate time to do this is when the building is generated, summoned etc. This will put your custom tile on every Atlas for every player, if they have seen that chunk.
 
