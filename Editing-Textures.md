@@ -22,7 +22,7 @@ You can create your own texture set with a unique name. See [Custom texture set]
 If another mod that you have installed adds a new biome, their biome ID will also be in this config file. Check the mod's config file to find out what ID their biome has been assigned. If the authors of the mod registered their biome in Forge Biome Dictionary with standard biome types, Antique Atlas will use that information to infer a fitting texture set. I.e. if a biome has been registered with type Water, water texture set will be assigned to it.
 
 ## Adding custom textures
-You can make your own textures and assign them to any biome in the config. Your textures must follow [the Autotile layout](http://blog.rpgmakerweb.com/tutorials/anatomy-of-an-autotile/). Examples:
+You can make your own textures and assign them to any biome in the config. Your textures must follow [the Autotile layout](https://www.rpgmakerweb.com/blog/classic-tutorial-how-autotiles-work). Examples:
 
 ![Forest tile](https://drive.google.com/uc?id=1vbjiUN8cK11hAJSSXEivCbV4Ez2Z2EX2)
 ![Mountains tile](https://drive.google.com/uc?id=13z3wVwtyyVuRV8KPXREPGilH5prNaGlp)
