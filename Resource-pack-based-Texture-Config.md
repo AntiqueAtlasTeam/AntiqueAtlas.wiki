@@ -99,6 +99,8 @@ Example for the nether bridge:
 }
 ```
 
+> Note: When different texture sets are stitched together, this as well means, that each texture of every texture set needs to tile to every other texture of any texture set involved.
+
 ## Textures
 
 During the load of a resource pack, all `.png` files under `assets/<modid>/textures/gui/tiles/<texture>.png` are read. These will be available to texture sets under the shortended id `<modid>:<texture>`.
