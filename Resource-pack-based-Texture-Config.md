@@ -5,7 +5,7 @@
 Though the generic idea of how textures are done in AntiqueAtlas stayed the same, all configurations moved to resource packs.
 As resource packs are client-side only, the server isn't involved in the rendering of the map at all.
 The server just transmits a representation of the world to the clients as tile data.
-_Tiles _are either an identifier of a biome, like `minecraft:birch_forest`, or an identifier of a pseudo biome used in AntiqueAtlas, like `antiqueatlas:ravine`. Every tile gets assigned exactly one _Texture Set_. Texture sets define the visual representation in the atlas and can be reused for similar tiles. For example, different forest biomes might share the texture set `antiqueatlas:forest`. To improve the visual diversity, texture sets can list several different textures.
+_Tiles_ are either an identifier of a biome, like `minecraft:birch_forest`, or an identifier of a pseudo biome used in AntiqueAtlas, like `antiqueatlas:ravine`. Every tile gets assigned exactly one _Texture Set_. Texture sets define the visual representation in the atlas and can be reused for similar tiles. For example, different forest biomes might share the texture set `antiqueatlas:forest`. To improve the visual diversity, texture sets can list several different textures.
 
 You can either ship the files as part of your own mod, or [create your own resource pack](https://minecraft.fandom.com/wiki/Resource_Pack) and load that on the clients.
 
@@ -90,10 +90,10 @@ Example for the nether bridge:
       "antiqueatlas:nether_hall": "both",
       "antiqueatlas:nether_fort_stairs": "both",
       "antiqueatlas:nether_throne": "both",
-      "antiqueatlas:nether_bridge_z": "horizontal",
-      "antiqueatlas:nether_bridge_end_z": "horizontal",
-      "antiqueatlas:nether_bridge_y": "vertical",
-      "antiqueatlas:nether_bridge_end_y": "vertical"
+      "antiqueatlas:nether_bridge_x": "horizontal",
+      "antiqueatlas:nether_bridge_end_x": "horizontal",
+      "antiqueatlas:nether_bridge_z": "vertical",
+      "antiqueatlas:nether_bridge_end_z": "vertical"
     }
   }
 }
