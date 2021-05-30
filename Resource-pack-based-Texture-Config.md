@@ -25,7 +25,7 @@ For the birch forest, the content of the file looks like this:
 }
 ```
 
-> Note: As AntiqueAtlas defines the texture sets used for all vanilla biomes, they start with `antiqueatlas:` and not `minecraft:`.
+> Note: As AntiqueAtlas defines the texture sets it's bringing with it, even those used for all vanilla biomes, the built-in texture sets all start with `antiqueatlas:` and not `minecraft:`.
 
 ## Definition of texture sets
 
