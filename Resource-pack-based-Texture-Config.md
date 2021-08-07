@@ -103,6 +103,13 @@ Example for the nether bridge:
 
 ## Textures
 
+You can make your own textures and assign them to any tile. Your textures must follow [the Autotile layout](https://www.rpgmakerweb.com/blog/classic-tutorial-how-autotiles-work). Examples:
+
+![Forest tile](https://drive.google.com/uc?id=1vbjiUN8cK11hAJSSXEivCbV4Ez2Z2EX2)
+![Mountains tile](https://drive.google.com/uc?id=13z3wVwtyyVuRV8KPXREPGilH5prNaGlp)
+
+In order to fit in with the default texture style, your textures should have a transparent background and be drawn with the single color `0x330000` (dark brown) with various alpha (transparency) levels.
+
 During the load of a resource pack, all `.png` files under `assets/<modid>/textures/gui/tiles/<texture>.png` are read. These will be available to texture sets under the shortended id `<modid>:<texture>`.
 
 For example, the texture set `antiqueatlas:birch` references the texture `antiqueatlas:birch2`. This means AntiqueAtlas will look for the actual texture file under the path: `assets/antiqueatlas/textures/gui/tiles/birch2.png`.
