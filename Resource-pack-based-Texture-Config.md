@@ -29,7 +29,7 @@ For the birch forest, the content of the file looks like this:
 
 ## Definition of texture sets
 
-Texture sets are defined under `assets/<modid>/atlas/texture_sets/<name>.json`. For example, the texture set `antiqueatlas:birch` is located under `assets/antiqueatlas/atlas/texture_set/birch.json`. The file contents of the texture sets can be a bit more involved. However, in most cases, it should be enough to only list the textures used for the texture set. For example, the file contents for the `antiqueatlas:birch` texture set looks like this:
+Texture sets are defined under `assets/<modid>/atlas/texture_sets/<name>.json`. For example, the texture set `antiqueatlas:birch` is located under `assets/antiqueatlas/atlas/texture_sets/birch.json`. The file contents of the texture sets can be a bit more involved. However, in most cases, it should be enough to only list the textures used for the texture set. For example, the file contents for the `antiqueatlas:birch` texture set looks like this:
 
 ```
 {
