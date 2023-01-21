@@ -1,10 +1,15 @@
 * [Home](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki)
 
-***
+## For Users
 
-* [Custom Biome Support](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Resource-pack-based-Texture-Config)
+* [Lost your Atlas?](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Recover)
 
+## For Modpack makers
 
-***
+* [Custom Markers](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Markers)
+* [Custom Biome](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Resource-pack-based-Texture-Config)
+* [Custom Structures](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Resource-pack-based-Texture-Config)
 
-* [API for Developers](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/API)
+## For Modders
+
+* [Atlas API](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/API)
