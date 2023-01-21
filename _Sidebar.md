@@ -1,4 +1,4 @@
-* [Home](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki)
+## [Home](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki)
 
 ## For Users
 
