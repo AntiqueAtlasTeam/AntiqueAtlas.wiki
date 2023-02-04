@@ -2,7 +2,7 @@
 
 ## For Users
 
-* [Lost your Atlas?](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Recover)
+* [Lost your Atlas?](https://github.com/AntiqueAtlasTeam/AntiqueAtlas/wiki/Recover-lost-Atlases)
 
 ## For Modpack makers
 
