@@ -16,7 +16,7 @@ Use this for Minecraft versions since 1.14:
 
 Replace the `1` with the number of the Atlas you're looking for.
 
-### But I'm still running old Minecraft in 2023
+### But I'm still running old Minecraft in 2024
 
 Use this command for old Minecraft versions:
 
